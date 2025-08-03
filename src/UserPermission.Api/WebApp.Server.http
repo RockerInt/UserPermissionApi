@@ -1,0 +1,12 @@
+@UserPermission.Api_HostAddress = http://localhost:5092
+
+GET {{UserPermission.Api_HostAddress}}/permissions/
+Accept: application/json
+
+POST {{UserPermission.Api_HostAddress}}/permissions/
+Accept: application/json
+
+PUT {{UserPermission.Api_HostAddress}}/permissions/
+Accept: application/json
+
+###
